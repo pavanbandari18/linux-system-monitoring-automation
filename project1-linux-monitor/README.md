@@ -1,0 +1,1 @@
+Install requirements with `pip install -r requirements.txt`, then run `python monitor.py`. See the root README for full beginner instructions and optional CloudWatch setup.\n
